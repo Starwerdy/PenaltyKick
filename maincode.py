@@ -21,10 +21,10 @@ class PenaltyShootout(wx.Frame):
         # Colors
         self.c_bg = '#0a0e14'   # Dark Background
         self.c_pri = '#58a6ff'  # Blue
-        self.c_acc = '#ffd700'  # Gold (Net Color)
+        self.c_acc = "#008000"  # Gold (Net Color)
         self.c_red = '#f85149'  # Red
         self.c_grn = '#7ee787'  # Green
-
+        self.c_anet = '#ffd700'
         # Layout Setup
         main = wx.BoxSizer(wx.VERTICAL)
         
@@ -93,7 +93,7 @@ class PenaltyShootout(wx.Frame):
         # --- REMOVED THE GROUND RECTANGLE HERE ---
         
         # Net Frame (Golden)
-        dc.SetPen(wx.Pen(self.c_acc, 4)); dc.SetBrush(wx.Brush('#0d1117'))
+        dc.SetPen(wx.Pen(self.c_anet, 4)); dc.SetBrush(wx.Brush('#0d1117'))
         dc.DrawRectangle(gx, gy, gw, gh)
         
         # Net Grid (Golden)
