@@ -1,2 +1,2 @@
 # PenaltyKick
-The AI vs Human Penalty Kick Game is a fast football challenge where the player takes shots while an AI-powered goalkeeper predicts the direction and tries to save them.
+A penalty shootout game built with Python and wxPython. You take shots against a goalkeeper and vice versa and try to get the higher score on the digital board.
